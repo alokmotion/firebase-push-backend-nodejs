@@ -1,0 +1,16 @@
+{
+  "name": "notification-backend",
+  "version": "1.0.0",
+  "description": "A simple backend to send push notifications.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "firebase-admin": "^11.11.0"
+  }
+}

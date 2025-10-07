@@ -1,0 +1,7 @@
+curl --location 'http://localhost:3000/send-notification' \
+--header 'Content-Type: application/json' \
+--data '{
+      "token": "YOUR_DEVICE_TOKEN",
+      "title": "Test from Backend",
+      "body": "Yayy! It is working! 🎉"
+    }'
